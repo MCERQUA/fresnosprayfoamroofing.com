@@ -17,7 +17,16 @@ HEAD_SHARED = """<link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="stylesheet" href="/assets/site.css"/>
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"/>
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png"/>
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"/>"""
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"/>
+<!-- jbt tracker (2026-11-28): GA4 G-MPEL9FS6HW + Ads AW-18264478605; logic in /assets/jbt-track.js -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MPEL9FS6HW"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-MPEL9FS6HW');gtag('config','AW-18264478605');
+window.JBT={phones:{'5597399519':'main','5596488508':'roofing'},thanks:['/thanks','/thank-you'],
+            adsLeadSendTo:'AW-18264478605/CRx4CKDkqrUdEI2nl4VE',adsCallSendTo:''};
+</script>
+<script src="/assets/jbt-track.js" defer></script>"""
 
 NAV = """<nav class="hidden lg:flex items-center gap-1 font-label-caps uppercase text-[11px] text-on-primary" aria-label="Main">
 <div class="relative group">
@@ -117,6 +126,7 @@ CONTACT_FAB = """<div class="hidden md:block fixed bottom-8 right-8 z-50 group">
 
 FORM_BLOCK = """<form name="roof-assessment" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field" class="grid md:grid-cols-2 gap-6 text-left">
 <input type="hidden" name="form-name" value="roof-assessment"/>
+<input type="hidden" name="utm_source"/><input type="hidden" name="utm_medium"/><input type="hidden" name="utm_campaign"/><input type="hidden" name="utm_term"/><input type="hidden" name="utm_content"/><input type="hidden" name="gclid"/><input type="hidden" name="click_id"/><input type="hidden" name="landing_page"/><input type="hidden" name="referrer"/>
 <p class="hidden"><label>Don't fill this out: <input name="bot-field"/></label></p>
 <div class="space-y-2">
 <label for="f-name" class="font-label-caps text-on-primary-container text-[10px] uppercase block">Full Name</label>
