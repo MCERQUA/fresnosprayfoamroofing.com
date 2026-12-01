@@ -163,7 +163,7 @@ def hub_page(a, c):
         footer=bp.FOOTER.replace("{form_block}", bp.FORM_BLOCK).replace("{cta_area}", f'anywhere in {ar["county"]}'),
         slug=slug, title=c.get("hub_title") or f"Commercial Roofing & Insulation {ar['name']}, CA | Allstate",
         meta_desc=c["hub_meta_desc"], h1=c["hub_h1"], subhead=c["hub_subhead"],
-        hero_img="hero-aerial.jpg", schema_block=schema, faq_schema="", faq_html="",
+        hero_img="job-fresno-foam-roof-v1.jpg", schema_block=schema, faq_schema="", faq_html="",
         body=body, updated_line="")
     out = os.path.join(SITE, a, "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -334,7 +334,7 @@ STAT_TILES_INSULATION = (
 SERVICE_PHOTO = {
     "spray-foam-roofing": ("service-spf-roof.jpg", "Fresh spray polyurethane foam on a commercial low-slope roof"),
     "silicone-roof-coating": ("service-silicone.jpg", "Spray-applying bright white silicone coating over a commercial roof"),
-    "foam-roof-repair": ("foam-macro.jpg", "Closed-cell spray foam up close: dense, waterproof, repairable"),
+    "foam-roof-repair": ("job-coating-closeup-v1.jpg", "Freshly applied roof coating, up close: seamless, waterproof, repairable"),
     "commercial-insulation": ("service-insulation.jpg", "Spray foam insulation going into a commercial warehouse ceiling"),
 }
 
@@ -495,7 +495,7 @@ def hub_page(a, c):
         footer=bp.FOOTER.replace("{form_block}", bp.FORM_BLOCK).replace("{cta_area}", f'anywhere in {ar["county"]}'),
         slug=slug, title=c.get("hub_title") or f"Commercial Roofing & Insulation {ar['name']}, CA | Allstate",
         meta_desc=c["hub_meta_desc"], h1=c["hub_h1"], subhead=c["hub_subhead"],
-        hero_img="hero-aerial.jpg", schema_block=schema, faq_schema="",
+        hero_img="job-fresno-foam-roof-v1.jpg", schema_block=schema, faq_schema="",
         body=body, updated_line="")
     out = os.path.join(SITE, a, "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)

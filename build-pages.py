@@ -387,7 +387,7 @@ dict(slug="foam-roof-repair-fresno", hero_img="service-silicone.jpg", area=[{"@t
 <p>Not sure what system is on your roof? Read our guide to <a class="text-secondary underline" href="/spray-polyurethane-foam-roofing">spray polyurethane foam roofing</a>, our breakdown of <a class="text-secondary underline" href="/how-long-does-spray-foam-roofing-last">how long foam roofs last</a>, or see <a class="text-secondary underline" href="/spray-foam-roofing-cost">what foam roofing costs</a> compared to replacement.</p>
 """),
 
-dict(slug="spray-foam-roofing-cost", hero_img="hero-aerial.jpg", area=[{"@type": "City", "name": "Fresno"}, {"@type": "AdministrativeArea", "name": "Central Valley"}],
+dict(slug="spray-foam-roofing-cost", hero_img="job-fresno-foam-roof-v1.jpg", area=[{"@type": "City", "name": "Fresno"}, {"@type": "AdministrativeArea", "name": "Central Valley"}],
  title="Spray Foam Roofing Cost 2026: Commercial Guide | Allstate",
  meta_desc="Spray foam roofing costs $4-$8/sq ft installed; recoats $2-$4. What drives commercial pricing and why SPF beats TPO on lifecycle. Bids: (559) 739-9519.",
  schema_name="Spray Foam Roofing Cost Guide",
@@ -512,7 +512,7 @@ dict(slug="commercial-roofing-fresno", hero_img="job-truck-real-v1.jpg", area=[{
 """),
 
 # ---------- City money pages ----------
-dict(slug="spray-foam-roofing-visalia", hero_img="hero-aerial.jpg", area=[{"@type": "City", "name": "Visalia"}, {"@type": "AdministrativeArea", "name": "Tulare County"}],
+dict(slug="spray-foam-roofing-visalia", hero_img="job-fresno-foam-roof-v1.jpg", area=[{"@type": "City", "name": "Visalia"}, {"@type": "AdministrativeArea", "name": "Tulare County"}],
  title="Spray Foam Roofing Visalia, CA | Allstate Spray Foam",
  meta_desc="Commercial spray foam roofing & silicone coatings in Visalia, CA — Allstate's home turf. Ag processing, warehouses & metal buildings. (559) 739-9519.",
  schema_name="Spray Foam Roofing Visalia",
@@ -591,7 +591,7 @@ dict(slug="spray-foam-roofing-hanford", hero_img="service-silicone.jpg", area=[{
 <p>It's the last roof the building needs. Install once, then <a class="text-secondary underline" href="/spray-polyurethane-foam-roofing">recoat on a 10–20 year cycle</a> forever — while the ~R-6.5-per-inch insulation pays you back on every cooling bill. See <a class="text-secondary underline" href="/spray-foam-roofing-cost">what it costs</a>, then book the free assessment: drone survey, core samples where needed, written bid in 48 hours. Also serving neighboring <a class="text-secondary underline" href="/spray-foam-roofing-visalia">Visalia</a> and <a class="text-secondary underline" href="/spray-foam-roofing-tulare">Tulare</a>.</p>
 """),
 
-dict(slug="spray-foam-roofing-merced", hero_img="hero-aerial.jpg", area=[{"@type": "City", "name": "Merced"}, {"@type": "City", "name": "Madera"}, {"@type": "AdministrativeArea", "name": "Merced County"}, {"@type": "AdministrativeArea", "name": "Madera County"}],
+dict(slug="spray-foam-roofing-merced", hero_img="job-fresno-foam-roof-v1.jpg", area=[{"@type": "City", "name": "Merced"}, {"@type": "City", "name": "Madera"}, {"@type": "AdministrativeArea", "name": "Merced County"}, {"@type": "AdministrativeArea", "name": "Madera County"}],
  title="Spray Foam Roofing Merced & Madera, CA | Allstate",
  meta_desc="Commercial spray foam roofing in Merced & Madera, CA — seamless SPF roofs and silicone coatings for warehouses, wineries and ag facilities. (559) 739-9519.",
  schema_name="Spray Foam Roofing Merced and Madera",
@@ -646,7 +646,7 @@ dict(slug="spray-foam-roofing-bakersfield", hero_img="materials-warehouse.jpg", 
 """),
 
 # ---------- Supporting articles (Article schema) ----------
-dict(slug="how-long-does-spray-foam-roofing-last", hero_img="foam-macro.jpg", schema_type="article",
+dict(slug="how-long-does-spray-foam-roofing-last", hero_img="job-coating-closeup-v1.jpg", schema_type="article",
  title="How Long Does a Spray Foam Roof Last? | Allstate",
  meta_desc="Spray foam roofs deliver 40-50+ years with scheduled recoats. Real lifespan data, the recoat cycle, and what kills foam roofs early. (559) 739-9519.",
  schema_name="How Long Does a Spray Foam Roof Last?",
