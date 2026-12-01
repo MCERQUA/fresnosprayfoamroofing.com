@@ -333,7 +333,7 @@ STAT_TILES_INSULATION = (
 
 SERVICE_PHOTO = {
     "spray-foam-roofing": ("service-spf-roof.jpg", "Fresh spray polyurethane foam on a commercial low-slope roof"),
-    "silicone-roof-coating": ("service-silicone.jpg", "Spray-applying bright white silicone coating over a commercial roof"),
+    "silicone-roof-coating": ("service-silicone.jpg", "Spray-applying bright white roof coating over a commercial roof"),
     "foam-roof-repair": ("job-coating-closeup-v1.jpg", "Freshly applied roof coating, up close: seamless, waterproof, repairable"),
     "commercial-insulation": ("service-insulation.jpg", "Spray foam insulation going into a commercial warehouse ceiling"),
 }
