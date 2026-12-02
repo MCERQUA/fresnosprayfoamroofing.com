@@ -40,11 +40,11 @@ AREAS = {
 SERVICES = {
     "spray-foam-roofing":    dict(name="Spray Foam Roofing", hero_img="service-spf-roof.jpg",
                                   parent="/spray-polyurethane-foam-roofing"),
-    "silicone-roof-coating": dict(name="Silicone Roof Coating", hero_img="service-silicone.jpg",
+    "silicone-roof-coating": dict(name="Silicone Roof Coating", hero_img="job-roof-aerial-v1.jpg",
                                   parent="/spray-polyurethane-foam-roofing"),
-    "foam-roof-repair":      dict(name="Foam Roof Repair", hero_img="service-silicone.jpg",
+    "foam-roof-repair":      dict(name="Foam Roof Repair", hero_img="job-roof-aerial-v1.jpg",
                                   parent="/foam-roof-repair-fresno"),
-    "commercial-insulation": dict(name="Commercial Insulation", hero_img="service-insulation.jpg",
+    "commercial-insulation": dict(name="Commercial Insulation", hero_img="job-insulation-ceiling-v1.jpg",
                                   parent="/spray-polyurethane-foam-roofing"),
 }
 
@@ -333,9 +333,9 @@ STAT_TILES_INSULATION = (
 
 SERVICE_PHOTO = {
     "spray-foam-roofing": ("service-spf-roof.jpg", "Fresh spray polyurethane foam on a commercial low-slope roof"),
-    "silicone-roof-coating": ("service-silicone.jpg", "Spray-applying bright white roof coating over a commercial roof"),
+    "silicone-roof-coating": ("job-roof-aerial-v1.jpg", "White flat roof on a commercial building seen from above"),
     "foam-roof-repair": ("job-coating-closeup-v1.jpg", "Freshly applied roof coating, up close: seamless, waterproof, repairable"),
-    "commercial-insulation": ("service-insulation.jpg", "Spray foam insulation going into a commercial warehouse ceiling"),
+    "commercial-insulation": ("job-insulation-ceiling-v1.jpg", "Spray foam insulation applied to attic roof decking"),
 }
 
 _CONTENT_ANCHOR = ('<!-- Content -->\n<section class="py-20 bg-background">\n'

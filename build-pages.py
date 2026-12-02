@@ -350,7 +350,7 @@ def faq_blocks(p):
 
 
 PAGES = [
-dict(slug="foam-roof-repair-fresno", hero_img="service-silicone.jpg", area=[{"@type": "City", "name": "Fresno"}, {"@type": "AdministrativeArea", "name": "Fresno County"}],
+dict(slug="foam-roof-repair-fresno", hero_img="job-roof-aerial-v1.jpg", area=[{"@type": "City", "name": "Fresno"}, {"@type": "AdministrativeArea", "name": "Fresno County"}],
  title="Foam Roof Repair Fresno, CA | Allstate Spray Foam Roofing",
  meta_desc="Foam roof repair in Fresno, CA — blisters, cracks, ponding water and UV damage fixed fast. Recoat instead of replacing. Free assessment: (559) 739-9519.",
  schema_name="Foam Roof Repair",
@@ -566,7 +566,7 @@ dict(slug="spray-foam-roofing-tulare", hero_img="service-spf-roof.jpg", area=[{"
 <p>We serve Tulare, Tipton, Pixley, Lindsay, and Porterville — with <a class="text-secondary underline" href="/spray-foam-roofing-visalia">Visalia</a> and <a class="text-secondary underline" href="/spray-foam-roofing-hanford">Hanford</a> minutes away. Fully licensed (Lic #C-2-1052735), SPFA member, and on dairy-country roofs every week. Free assessments include a drone survey and written bid within 48 hours.</p>
 """),
 
-dict(slug="spray-foam-roofing-hanford", hero_img="service-silicone.jpg", area=[{"@type": "City", "name": "Hanford"}, {"@type": "AdministrativeArea", "name": "Kings County"}],
+dict(slug="spray-foam-roofing-hanford", hero_img="job-roof-aerial-v1.jpg", area=[{"@type": "City", "name": "Hanford"}, {"@type": "AdministrativeArea", "name": "Kings County"}],
  title="Spray Foam Roofing Hanford, CA | Commercial SPF | Allstate",
  meta_desc="Commercial spray foam roofing & silicone coatings in Hanford, CA. Seamless SPF for Kings County ag processing, warehouses & metal buildings. (559) 739-9519.",
  schema_name="Spray Foam Roofing Hanford",
@@ -702,7 +702,7 @@ dict(slug="spray-foam-roofing-installation", hero_img="service-spf-roof.jpg", sc
 <p>SPF is the most installer-sensitive roof system there is: ratio, temperature, pass thickness, and coating coverage all determine whether you get the <a class="text-secondary underline" href="/how-long-does-spray-foam-roofing-last">50-year outcome</a> or an early failure. We've been spraying for 20+ years as SPFA members, fully licensed (Lic #C-2-1052735). Read more on <a class="text-secondary underline" href="/spray-polyurethane-foam-roofing">how SPF systems work</a> or check <a class="text-secondary underline" href="/spray-foam-roofing-cost">typical costs</a>.</p>
 """),
 
-dict(slug="spray-foam-vs-tpo-roofing", hero_img="service-silicone.jpg", schema_type="article",
+dict(slug="spray-foam-vs-tpo-roofing", hero_img="job-roof-aerial-v1.jpg", schema_type="article",
  title="Spray Foam vs TPO Roofing: Which Is Better? | Allstate",
  meta_desc="Spray foam vs TPO roofing compared honestly: seams, insulation, lifespan, tear-off and lifecycle cost for commercial buildings. (559) 739-9519.",
  schema_name="Spray Foam vs TPO Roofing Comparison",
