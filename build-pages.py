@@ -618,7 +618,7 @@ dict(slug="spray-foam-roofing-merced", hero_img="job-fresno-foam-roof-v1.jpg", a
 <p>Drone survey, physical inspection, core samples where warranted, written bid within 48 hours — free, anywhere in Merced and Madera counties including Atwater, Livingston, Chowchilla, and Oakhurst. Fully licensed (Lic #C-2-1052735), SPFA member, 20+ years in the Valley.</p>
 """),
 
-dict(slug="spray-foam-roofing-bakersfield", hero_img="materials-warehouse.jpg", area=[{"@type": "City", "name": "Bakersfield"}, {"@type": "AdministrativeArea", "name": "Kern County"}],
+dict(slug="spray-foam-roofing-bakersfield", hero_img="job-roof-aerial-v1.jpg", area=[{"@type": "City", "name": "Bakersfield"}, {"@type": "AdministrativeArea", "name": "Kern County"}],
  title="Spray Foam Roofing Bakersfield, CA | Commercial SPF | Allstate",
  meta_desc="Commercial spray foam roofing in Bakersfield, CA — industrial-grade SPF and silicone coatings for oil, logistics and ag buildings in Kern County. (559) 739-9519.",
  schema_name="Spray Foam Roofing Bakersfield",

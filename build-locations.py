@@ -44,7 +44,7 @@ SERVICES = {
                                   parent="/spray-polyurethane-foam-roofing"),
     "foam-roof-repair":      dict(name="Foam Roof Repair", hero_img="job-roof-aerial-v1.jpg",
                                   parent="/foam-roof-repair-fresno"),
-    "commercial-insulation": dict(name="Commercial Insulation", hero_img="job-insulation-ceiling-v1.jpg",
+    "commercial-insulation": dict(name="Commercial Insulation", hero_img="job-roof-aerial-v1.jpg",
                                   parent="/spray-polyurethane-foam-roofing"),
 }
 
@@ -335,7 +335,7 @@ SERVICE_PHOTO = {
     "spray-foam-roofing": ("service-spf-roof.jpg", "Fresh spray polyurethane foam on a commercial low-slope roof"),
     "silicone-roof-coating": ("job-roof-aerial-v1.jpg", "White flat roof on a commercial building seen from above"),
     "foam-roof-repair": ("job-coating-closeup-v1.jpg", "Freshly applied roof coating, up close: seamless, waterproof, repairable"),
-    "commercial-insulation": ("job-insulation-ceiling-v1.jpg", "Spray foam insulation applied to attic roof decking"),
+    "commercial-insulation": ("job-coating-closeup-v1.jpg", "Freshly applied roof coating, up closic roof decking"),
 }
 
 _CONTENT_ANCHOR = ('<!-- Content -->\n<section class="py-20 bg-background">\n'
