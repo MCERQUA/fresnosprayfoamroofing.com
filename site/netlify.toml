@@ -259,3 +259,16 @@
   to = "/bakersfield/spray-foam-roofing"
   status = 301
   force = true
+# Post-submit landing: /thanks and /thanks/ serve the branded thanks/index.html
+# (200 rewrite, force=true so it wins over extensionless resolution preferring
+# thanks.html; thanks.html itself is untouched and still serves at its own URL)
+[[redirects]]
+  from = "/thanks"
+  to = "/thanks/index.html"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/thanks/"
+  to = "/thanks/index.html"
+  status = 200
+  force = true
